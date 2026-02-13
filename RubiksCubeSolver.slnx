@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="RubiksCubeSolver/RubiksCubeSolver.vcxproj" Id="9c2836db-30fb-4b83-ac24-055f84760fd7" />
+</Solution>
